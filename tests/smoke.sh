@@ -19,7 +19,7 @@ pid=$!
 trap 'tail -40 client.log; kill "$pid" || true' EXIT
 for i in {1..100}; do
     kill -0 "$pid"
-    if grep -q 'textures/atlas/gui.png' client.log; then break; fi
+    if grep -q 'Created:.*atlas' client.log; then break; fi
     sleep 1
 done
 sleep 8
@@ -27,7 +27,9 @@ window=$(xdotool search --onlyvisible --name Minecraft | head -1)
 xdotool windowfocus "$window"
 xdotool key --delay 150 shift+i
 sleep 3
-import -window "$window" panel.png
+xdotool key F2
+sleep 3
+cp screenshots/*.png panel.png
 xdotool key i
 sleep 2
 grep -q 'enabled=false' config/legacy-network.properties

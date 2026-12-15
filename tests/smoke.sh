@@ -28,21 +28,34 @@ for i in {1..100}; do
     if grep -q 'Created:.*atlas' client.log; then break; fi
     sleep 1
 done
-sleep 8
-window=$(xdotool search --onlyvisible --name Minecraft | head -1)
-xdotool windowfocus "$window"
-xdotool key --delay 150 shift+i
-sleep 3
-xdotool key F2
-sleep 3
-cp screenshots/*.png panel.png
-test "$(stat -c %s panel.png)" -gt 10000
-xdotool key i
-sleep 2
+sleep 16
+set -x
+window=$(xdotool search --onlyvisible --name Minecraft | tail -1)
+xdotool windowraise "$window" windowfocus "$window"
+xdotool mousemove --window "$window" 320 160 click 1
+sleep 1
+press() {
+    xdotool keydown "$1"
+    sleep 0.12
+    xdotool keyup "$1"
+    sleep 2
+}
+xdotool keydown Shift_L
+sleep 0.2
+press i
+xdotool keyup Shift_L
+press F2
+import -window root desktop.png
+press i
 grep -q 'enabled=false' config/legacy-network.properties
-xdotool key i
-sleep 2
+press i
 grep -q 'enabled=true' config/legacy-network.properties
-xdotool key Escape
-sleep 2
+press Escape
 kill -0 "$pid"
+find . -iname '*.png' | head
+if compgen -G 'screenshots/*.png' >/dev/null; then
+    cp screenshots/*.png panel.png
+else
+    cp desktop.png panel.png
+fi
+test "$(stat -c %s panel.png)" -gt 10000

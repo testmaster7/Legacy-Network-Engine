@@ -84,7 +84,7 @@ final class Panel extends Screen {
         label(d,"[Esc] Close",211,143,WHITE);
     }
     @Override public boolean mouseClicked(MouseButtonEvent c,boolean twice) {
-        if(c.button()!=0) return false;
+        if(c.button()!=com.mojang.blaze3d.platform.InputConstants.MOUSE_BUTTON_LEFT) return false;
         double a=c.x(),b=c.y();
         if(hit(a,b,260,5,24,24)) onClose();
         else if(hit(a,b,242,35,38,22)) { prefs.toggle(); choose(); }

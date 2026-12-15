@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "legacy_network",
-  "version": "1.0.0+26.3",
+  "version": "1.0.1+26.3",
   "name": "Legacy Network Engine",
   "description": "Fabric 26.3 • Made by testmaster7. Compare saved regional servers using vanilla ping results. I toggles recommendations. Shift + I opens settings. Discord https://discord.gg/1989xcpvp",
   "authors": ["testmaster7"],

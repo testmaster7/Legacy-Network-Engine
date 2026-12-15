@@ -4,7 +4,7 @@
 
 **Minecraft Java 26.3 · Fabric · Client only · Made by testmaster7**
 
-[**Download the 26.3 JAR**](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v1.0.0-mc26.3/legacy-network-engine-1.0.0%2B26.3.jar) · [Releases](https://github.com/testmaster7/Legacy-Network-Engine/releases) · [Discord](https://discord.gg/1989xcpvp)
+[**Download the 26.3 JAR**](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v1.0.1-mc26.3/legacy-network-engine-1.0.1%2B26.3.jar) · [Releases](https://github.com/testmaster7/Legacy-Network-Engine/releases) · [Discord](https://discord.gg/1989xcpvp)
 
 Compare the server-list ping of your saved addresses for NAC, NAE, NAW or Miami. The panel offers a **Join** button for the quickest successful response in the selected region. You decide whether to connect. NAC is selected by default.
 

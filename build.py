@@ -38,6 +38,6 @@ run("javac","--release","25","-encoding","UTF-8","-proc:none","-cp",cp,"-d","cla
     *sorted(Path("../src").rglob("*.java")))
 run("javac","-cp","classes","-d","tests","../tests/Check.java")
 run("java","-ea","-cp",os.pathsep.join(["classes","tests"]),"net.testmaster7.legacy.Check")
-name = "legacy-network-engine-1.0.0+26.3.jar"
+name = "legacy-network-engine-1.0.1+26.3.jar"
 run("jar","cf",name,"-C","classes",".")
 print("Built",Path(name).resolve())

@@ -52,6 +52,9 @@ press i
 grep -q 'enabled=false' config/legacy-network.properties
 press i
 grep -q 'enabled=true' config/legacy-network.properties
+xdotool mousemove --window "$window" 500 380 click 1
+sleep 2
+grep -q 'region=NAE' config/legacy-network.properties
 press Escape
 kill -0 "$pid"
 find . -iname '*.png' | head

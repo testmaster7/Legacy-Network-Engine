@@ -1,5 +1,5 @@
-"""Rebuild from pinned Mojang and Fabric artifacts with JDK 21 and Python 3.10+."""
-import concurrent.futures, hashlib, io, json, os, pathlib, shutil, subprocess, zipfile
+"""Rebuild from pinned Mojang and Fabric artifacts with JDK 25 and Python 3.10+."""
+import concurrent.futures, hashlib, json, os, pathlib, shutil, subprocess, zipfile
 
 Path = pathlib.Path
 root = Path(__file__).resolve().parent
@@ -24,35 +24,20 @@ with concurrent.futures.ThreadPoolExecutor(6) as pool:
 def run(*args):
     subprocess.run(args, check=True)
 
-def remap(src, dst, mappings, before, after, *classpath):
-    Path(dst).unlink(missing_ok=True)
-    run("java","-Xmx2G","-jar","tr.jar",src,dst,mappings,before,after,*classpath)
-
-for name in ("inter","yarn"):
-    with zipfile.ZipFile(name+".jar") as jar:
-        Path(name).write_bytes(jar.read("mappings/mappings.tiny"))
-if not Path("named.jar").exists() or not Path("i.jar").exists():
-    remap("lib/client.jar","i.jar","inter","official","intermediary")
-    remap("i.jar","named.jar","yarn","intermediary","named")
-
 api = next(Path("loader").glob("fabric-api-*.jar"))
-with zipfile.ZipFile(api) as bundle, zipfile.ZipFile("api.jar","w") as out:
+shutil.rmtree("modules",ignore_errors=True)
+Path("modules").mkdir()
+with zipfile.ZipFile(api) as bundle:
     for name in bundle.namelist():
-        if name.startswith(tuple("META-INF/jars/fabric-"+n for n in
-                                 ["api-base-","key-binding-api-","lifecycle-events-","screen-api-"])):
-            with zipfile.ZipFile(io.BytesIO(bundle.read(name))) as module:
-                for file in module.namelist():
-                    if file.startswith("net/") and file.endswith(".class"):
-                        out.writestr(file,module.read(file))
-remap("api.jar","api-n.jar","yarn","intermediary","named","i.jar")
-cp = os.pathsep.join(["named.jar","api-n.jar","lib/*","loader/*"])
+        if name.startswith("META-INF/jars/") and name.endswith(".jar"):
+            Path("modules",Path(name).name).write_bytes(bundle.read(name))
+cp = os.pathsep.join(["modules/*","lib/*","loader/*"])
 shutil.rmtree("classes",ignore_errors=True)
 shutil.copytree("../resources","classes")
-run("javac","-source","21","-target","21","-encoding","UTF-8","-proc:none","-cp",cp,"-d","classes",
+run("javac","--release","25","-encoding","UTF-8","-proc:none","-cp",cp,"-d","classes",
     *sorted(Path("../src").rglob("*.java")))
 run("javac","-cp","classes","-d","tests","../tests/Check.java")
 run("java","-ea","-cp",os.pathsep.join(["classes","tests"]),"net.testmaster7.legacy.Check")
-run("jar","cf","dev.jar","-C","classes",".")
-name = "legacy-network-engine-1.0.0+1.21.11.jar"
-remap("dev.jar",name,"yarn","named","intermediary","named.jar","api-n.jar")
+name = "legacy-network-engine-1.0.0+26.3.jar"
+run("jar","cf",name,"-C","classes",".")
 print("Built",Path(name).resolve())

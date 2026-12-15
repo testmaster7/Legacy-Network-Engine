@@ -2,16 +2,16 @@
 
 # Legacy Network Engine
 
-**Minecraft Java 1.21.11 · Fabric · Client only · Made by testmaster7**
+**Minecraft Java 26.3 · Fabric · Client only · Made by testmaster7**
 
-[**Download the 1.21.11 JAR**](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v1.0.0/legacy-network-engine-1.0.0%2B1.21.11.jar) · [Releases](https://github.com/testmaster7/Legacy-Network-Engine/releases) · [Discord](https://discord.gg/1989xcpvp)
+[**Download the 26.3 JAR**](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v1.0.0-mc26.3/legacy-network-engine-1.0.0%2B26.3.jar) · [Releases](https://github.com/testmaster7/Legacy-Network-Engine/releases) · [Discord](https://discord.gg/1989xcpvp)
 
 Compare the server-list ping of your saved addresses for NAC, NAE, NAW or Miami. The panel offers a **Join** button for the quickest successful response in the selected region. You decide whether to connect. NAC is selected by default.
 
 ## Install
 
-1. Install [Fabric Loader](https://fabricmc.net/use/installer/) 0.18.4 or later for Minecraft **1.21.11**. Use Java 21.
-2. Put the JAR above and [Fabric API for 1.21.11](https://modrinth.com/mod/fabric-api/versions?g=1.21.11&l=fabric) into your instance's mods folder. On the Windows default launcher, use `%appdata%\.minecraft\mods`.
+1. Install [Fabric Loader](https://fabricmc.net/use/installer/) 0.20.1 or later for Minecraft **26.3**. Use Java 25.
+2. Put the JAR above and [Fabric API for 26.3](https://modrinth.com/mod/fabric-api/versions?g=26.3&l=fabric) into your instance's mods folder. On the Windows default launcher, use `%appdata%\.minecraft\mods`.
 3. Launch the Fabric profile. No server installation is needed.
 
 ## Compare addresses before joining
@@ -38,6 +38,8 @@ The mod does not switch servers in the background, change the current connection
 
 ## Build and test
 
-Use JDK 21, Python 3.10+ and curl. Run `python build.py` at the repository root. The build downloads checksum-pinned dependencies, runs the selection and settings tests, and writes the remapped JAR to `build/`. The included Linux smoke test launches Fabric under Xvfb and checks opening and toggling the menu. The Minecraft client is not distributed in the mod.
+Use JDK 25, Python 3.10+ and curl. Run `python build.py` at the repository root. The build downloads checksum-pinned dependencies, runs the selection and settings tests, and writes the JAR to `build/`. The included Linux smoke test launches Fabric under Xvfb and checks opening and toggling the menu. The Minecraft client is not distributed in the mod.
 
 [Report an issue](https://github.com/testmaster7/Legacy-Network-Engine/issues) · [discord.gg/1989xcpvp](https://discord.gg/1989xcpvp)
+
+[Original Fabric 1.21.11 release](https://github.com/testmaster7/Legacy-Network-Engine/releases/tag/v1.0.0)

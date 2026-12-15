@@ -20,7 +20,7 @@ import concurrent.futures
 with concurrent.futures.ThreadPoolExecutor(6) as pool:
     list(pool.map(download,objects.values()))
 PY
-java -Xmx2G -cp '../lib/*:../loader/*' net.fabricmc.loader.impl.launch.knot.KnotClient --gameDir . --assetsDir assets --assetIndex 34 --version 26.3 --accessToken dummy --username Tester --width 1200 --height 720 >client.log 2>&1 &
+SDL_VIDEO_DRIVER=x11 ALSOFT_DRIVERS=null java -Xmx2G -cp '../lib/*:../loader/*' net.fabricmc.loader.impl.launch.knot.KnotClient --gameDir . --assetsDir assets --assetIndex 34 --version 26.3 --accessToken dummy --username Tester --width 1200 --height 720 >client.log 2>&1 &
 pid=$!
 trap 'tail -100 client.log; kill "$pid" || true' EXIT
 for i in {1..100}; do
@@ -30,9 +30,11 @@ for i in {1..100}; do
 done
 sleep 16
 set -x
-window=$(xdotool search --onlyvisible --name Minecraft | tail -1)
-xdotool windowraise "$window" windowfocus "$window"
-xdotool mousemove --window "$window" 320 160 click 1
+xwininfo -root -tree
+import -window root before.png
+window=$(xwininfo -root -tree | awk '/[0-9]+x[0-9]+[+-]/ {split($0,a," ");for(i=1;i<=NF;i++) if($i ~ /^[0-9]+x[0-9]+[+-]/){split($i,v,/[x+-]/); if(v[1]*v[2]>area){area=v[1]*v[2];id=$1}}}END{print id}')
+test -n "$window"
+xdotool windowfocus "$window"
 sleep 1
 press() {
     xdotool keydown "$1"

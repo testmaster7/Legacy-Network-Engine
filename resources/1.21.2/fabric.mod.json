@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "legacy_network",
+  "version": "1.0.1+1.21.2",
+  "name": "Legacy Network Engine",
+  "description": "Fabric 1.21.2 • Made by testmaster7. Compare saved regional servers using vanilla ping results. I toggles recommendations. Shift + I opens settings. Discord https://discord.gg/1989xcpvp",
+  "authors": [
+    "testmaster7"
+  ],
+  "contact": {
+    "homepage": "https://discord.gg/1989xcpvp",
+    "sources": "https://github.com/testmaster7/Legacy-Network-Engine",
+    "issues": "https://github.com/testmaster7/Legacy-Network-Engine/issues"
+  },
+  "icon": "assets/legacy_network/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.testmaster7.legacy.Engine"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "=1.21.2",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

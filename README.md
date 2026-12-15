@@ -1,45 +1,35 @@
-<p align="center"><img width="124" alt="Legacy Network Engine" src="resources/assets/legacy_network/icon.png"></p>
+**Legacy Network Engine · Fabric 1.21 – 26.3**
 
-# Legacy Network Engine
+I toggles recommendations. Shift + I opens settings. This compares saved server pings. Your connection and server location determine latency.
 
-**Minecraft Java 26.3 · Fabric · Client only · Made by testmaster7**
+Install **one JAR** for your exact Minecraft version in your profile’s `mods` folder, alongside [Fabric API](https://modrinth.com/mod/fabric-api/versions?l=fabric). Use Fabric Loader 0.20.1 or newer. Use Java 21 for 1.21.x and Java 25 for 26.x. Reassign shared shortcuts under Controls.
 
-[**Download the 26.3 JAR**](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v1.0.1-mc26.3/legacy-network-engine-1.0.1%2B26.3.jar) · [Releases](https://github.com/testmaster7/Legacy-Network-Engine/releases) · [Discord](https://discord.gg/1989xcpvp)
+| Minecraft Java | Mod | Fabric API |
+|---|---|---|
+| 26.3 | [Download 26.3](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v1.0.1-mc26.3/legacy-network-engine-1.0.1%2B26.3.jar) | [API 26.3](https://modrinth.com/mod/fabric-api/versions?g=26.3&l=fabric) |
+| 26.2 | [Download 26.2](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B26.2.jar) | [API 26.2](https://modrinth.com/mod/fabric-api/versions?g=26.2&l=fabric) |
+| 26.1.2 | [Download 26.1.2](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B26.1.2.jar) | [API 26.1.2](https://modrinth.com/mod/fabric-api/versions?g=26.1.2&l=fabric) |
+| 26.1.1 | [Download 26.1.1](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B26.1.1.jar) | [API 26.1.1](https://modrinth.com/mod/fabric-api/versions?g=26.1.1&l=fabric) |
+| 26.1 | [Download 26.1](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B26.1.jar) | [API 26.1](https://modrinth.com/mod/fabric-api/versions?g=26.1&l=fabric) |
+| 1.21.11 | [Download 1.21.11](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v1.0.0/legacy-network-engine-1.0.0%2B1.21.11.jar) | [API 1.21.11](https://modrinth.com/mod/fabric-api/versions?g=1.21.11&l=fabric) |
+| 1.21.10 | [Download 1.21.10](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.10.jar) | [API 1.21.10](https://modrinth.com/mod/fabric-api/versions?g=1.21.10&l=fabric) |
+| 1.21.9 | [Download 1.21.9](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.9.jar) | [API 1.21.9](https://modrinth.com/mod/fabric-api/versions?g=1.21.9&l=fabric) |
+| 1.21.8 | [Download 1.21.8](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.8.jar) | [API 1.21.8](https://modrinth.com/mod/fabric-api/versions?g=1.21.8&l=fabric) |
+| 1.21.7 | [Download 1.21.7](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.7.jar) | [API 1.21.7](https://modrinth.com/mod/fabric-api/versions?g=1.21.7&l=fabric) |
+| 1.21.6 | [Download 1.21.6](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.6.jar) | [API 1.21.6](https://modrinth.com/mod/fabric-api/versions?g=1.21.6&l=fabric) |
+| 1.21.5 | [Download 1.21.5](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.5.jar) | [API 1.21.5](https://modrinth.com/mod/fabric-api/versions?g=1.21.5&l=fabric) |
+| 1.21.4 | [Download 1.21.4](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.4.jar) | [API 1.21.4](https://modrinth.com/mod/fabric-api/versions?g=1.21.4&l=fabric) |
+| 1.21.3 | [Download 1.21.3](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.3.jar) | [API 1.21.3](https://modrinth.com/mod/fabric-api/versions?g=1.21.3&l=fabric) |
+| 1.21.2 | [Download 1.21.2](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.2.jar) | [API 1.21.2](https://modrinth.com/mod/fabric-api/versions?g=1.21.2&l=fabric) |
+| 1.21.1 | [Download 1.21.1](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.1.jar) | [API 1.21.1](https://modrinth.com/mod/fabric-api/versions?g=1.21.1&l=fabric) |
+| 1.21 | [Download 1.21](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/fabric-1.21-to-26.3/legacy-network-engine-1.0.1%2B1.21.jar) | [API 1.21](https://modrinth.com/mod/fabric-api/versions?g=1.21&l=fabric) |
 
-Compare the server-list ping of your saved addresses for NAC, NAE, NAW or Miami. The panel offers a **Join** button for the quickest successful response in the selected region. You decide whether to connect. NAC is selected by default.
+Ports by testmaster7 · [Discord](https://discord.gg/1989xcpvp) · [Source and build instructions](https://github.com/testmaster7/Legacy-Network-Engine/tree/fabric-1.21-to-26.3)
 
-## Install
+Checked with Fabric Loader and the other eight mods. Multiplayer gameplay was not tested.
 
-1. Install [Fabric Loader](https://fabricmc.net/use/installer/) 0.20.1 or later for Minecraft **26.3**. Use Java 25.
-2. Put the JAR above and [Fabric API for 26.3](https://modrinth.com/mod/fabric-api/versions?g=26.3&l=fabric) into your instance's mods folder. On the Windows default launcher, use `%appdata%\.minecraft\mods`.
-3. Launch the Fabric profile. No server installation is needed.
+## Building the new targets
 
-## Compare addresses before joining
+Use JDK 25, Python 3.10+ and curl. From this directory, run `python rebuild.py 1.21.5` with any version listed in `targets.json`. The output goes in `build/<version>/`. Game files are fetched from Mojang for local use. Source folders are shared by versions with identical Java files. The build combines shared resources with the selected version’s resources.
 
-1. Open **Multiplayer**. Add the official addresses you want to compare, using only servers you trust. Edit the **Server Name** field to start with a region tag. Leave the **Server Address** unchanged.
-2. For example, name two alternative entrances to the same network `[NAC] Dallas` and `[NAC] Central`. Other supported prefixes are `[NAE]`, `[NAW]` and `[Miami]`. Tags are case insensitive. Only tag addresses you're happy to compare together.
-3. Scroll through the list so the entries become visible and wait for their ping bars to finish loading. Press **Shift + I**. Choose a region, review the server name and milliseconds, then click **Join**. Failed or unmeasured entries are skipped. Refresh the multiplayer list and reopen the panel to compare again.
-
-## Controls
-
-| Key | Action |
-| --- | --- |
-| **I** | Toggle regional recommendations. On the title and multiplayer screens this also opens the panel. |
-| **Shift + I** | Open the panel from the title screen, multiplayer list or gameplay. |
-| **Esc** | Return to the previous screen. |
-
-Rebind the keyboard shortcut under **Options → Controls → Key Binds → Legacy Network Engine**. If another mod uses I, give one of them a different key. Settings persist in `config/legacy-network.properties`.
-
-## What changes
-
-A different endpoint can give you a shorter connection when the network offers alternatives. With just one address the mod cannot find a better route. A server-list sample can reflect a proxy and can differ from match latency. During gameplay the panel displays your server-reported player-list ping. Changing the region during a match sets the preference for your next comparison.
-
-The mod does not switch servers in the background, change the current connection, send extra probes, rewrite gameplay packets, simulate lower ping, or run a VPN. It collects no telemetry. There is no guaranteed millisecond reduction.
-
-## Build and test
-
-Use JDK 25, Python 3.10+ and curl. Run `python build.py` at the repository root. The build downloads checksum-pinned dependencies, runs the selection and settings tests, and writes the JAR to `build/`. The included Linux smoke test launches Fabric under Xvfb and checks opening and toggling the menu. The Minecraft client is not distributed in the mod.
-
-[Report an issue](https://github.com/testmaster7/Legacy-Network-Engine/issues) · [discord.gg/1989xcpvp](https://discord.gg/1989xcpvp)
-
-[Original Fabric 1.21.11 release](https://github.com/testmaster7/Legacy-Network-Engine/releases/tag/v1.0.0)
+The 1.21.11 and 26.3 downloads use the original builds. Their sources remain on the original branches.

@@ -1,10 +1,15 @@
 <p align="center"><img width="124" alt="Legacy Network Engine" src="resources/assets/legacy_network/icon.png"></p>
 
+## Fabric downloads
+
+Install one JAR for your Minecraft version with Fabric API. Remove the older copy first. Mod Menu is optional. Minecraft’s language setting selects English, Spanish, French, German or Japanese. English is the fallback.
+
+[26.4](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B26.4.jar) | [26.3](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B26.3.jar) | [26.2](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B26.2.jar) | [26.1.2](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B26.1.2.jar) | [26.1.1](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B26.1.1.jar) | [26.1](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B26.1.jar) | [1.21.11](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.11.jar) | [1.21.10](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.10.jar) | [1.21.9](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.9.jar) | [1.21.8](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.8.jar) | [1.21.7](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.7.jar) | [1.21.6](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.6.jar) | [1.21.5](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.5.jar) | [1.21.4](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.4.jar) | [1.21.3](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.3.jar) | [1.21.2](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.2.jar) | [1.21.1](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.1.jar) | [1.21](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v2026.12.17/legacy-network-engine-1.0.2%2B1.21.jar)
+
 # Legacy Network Engine
 
 **Minecraft Java 1.21.11 · Fabric · Client only · Made by testmaster7**
 
-[**Download the 1.21.11 JAR**](https://github.com/testmaster7/Legacy-Network-Engine/releases/download/v1.0.0/legacy-network-engine-1.0.0%2B1.21.11.jar) · [Releases](https://github.com/testmaster7/Legacy-Network-Engine/releases) · [Discord](https://discord.gg/1989xcpvp)
 
 Compare the server-list ping of your saved addresses for NAC, NAE, NAW or Miami. The panel offers a **Join** button for the quickest successful response in the selected region. You decide whether to connect. NAC is selected by default.
 
@@ -23,7 +28,6 @@ Compare the server-list ping of your saved addresses for NAC, NAE, NAW or Miami.
 ## Controls
 
 | Key | Action |
-| --- | --- |
 | **I** | Toggle regional recommendations. On the title and multiplayer screens this also opens the panel. |
 | **Shift + I** | Open the panel from the title screen, multiplayer list or gameplay. |
 | **Esc** | Return to the previous screen. |

@@ -1,0 +1,16 @@
+{
+  "key.category.legacy_network.controls": "Legacy Network Engine",
+  "key.legacy_network.toggle": "Alternar optimización (Mayús para el menú)",
+  "legacy_network_engine.ui.484f54c8": "Sugerencias regionales desactivadas",
+  "legacy_network_engine.ui.a1377494": "[{}] Alternar",
+  "legacy_network_engine.ui.fe0ac7fb": "[Esc] Cerrar",
+  "legacy_network_engine.ui.fbd2f": " NO",
+  "legacy_network_engine.ui.81ff": " SÍ",
+  "legacy_network_engine.ui.30713e2c": "Entrar en {}  {} ms",
+  "legacy_network_engine.ui.c843e58d": "Optimización",
+  "legacy_network_engine.ui.4f60b72b": "Sin datos de latencia",
+  "legacy_network_engine.ui.3da6e393": "Región preferida",
+  "legacy_network_engine.ui.aeda61b7": "Multijugador: marca nombres [{}]",
+  "legacy_network_engine.ui.eba84e36": "Sin servidor [{}]. Espera en la lista y vuelve.",
+  "legacy_network_engine.ui.d3780adc": "Ping del servidor: {} ms"
+}

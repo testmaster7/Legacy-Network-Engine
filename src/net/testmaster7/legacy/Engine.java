@@ -31,7 +31,7 @@ public final class Engine implements ClientModInitializer {
                 } else {
                     prefs.toggle();
                     client.player.sendMessage(Text.literal("Legacy Network • " + prefs.region +
-                        (prefs.enabled ? " ON" : " OFF")),true);
+                        (prefs.enabled ? net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.81ff") : net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.fbd2f"))),true);
                 }
             }
         });

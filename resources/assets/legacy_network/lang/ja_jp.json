@@ -1,0 +1,16 @@
+{
+  "key.category.legacy_network.controls": "Legacy Network Engine",
+  "key.legacy_network.toggle": "最適化切り替え（Shiftでメニュー）",
+  "legacy_network_engine.ui.484f54c8": "地域の推奨なし",
+  "legacy_network_engine.ui.a1377494": "[{}] 切り替え",
+  "legacy_network_engine.ui.fe0ac7fb": "[Esc] 閉じる",
+  "legacy_network_engine.ui.fbd2f": " オフ",
+  "legacy_network_engine.ui.81ff": " オン",
+  "legacy_network_engine.ui.30713e2c": "参加 {}  {} ms",
+  "legacy_network_engine.ui.c843e58d": "最適化",
+  "legacy_network_engine.ui.4f60b72b": "遅延データなし",
+  "legacy_network_engine.ui.3da6e393": "優先地域",
+  "legacy_network_engine.ui.aeda61b7": "マルチ：名前にタグを付ける [{}]",
+  "legacy_network_engine.ui.eba84e36": "サーバー [{}] の一覧で待ち、再度開いてください。",
+  "legacy_network_engine.ui.d3780adc": "サーバー遅延：{} ms"
+}

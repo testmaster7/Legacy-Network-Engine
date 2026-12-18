@@ -1,1 +1,16 @@
-{"key.category.legacy_network.controls":"Legacy Network Engine","key.legacy_network.toggle":"Toggle optimization (Shift for menu)"}
+{
+  "key.category.legacy_network.controls": "Legacy Network Engine",
+  "key.legacy_network.toggle": "Toggle optimization (Shift for menu)",
+  "legacy_network_engine.ui.484f54c8": "Regional recommendations off",
+  "legacy_network_engine.ui.a1377494": "[{}] Toggle",
+  "legacy_network_engine.ui.fe0ac7fb": "[Esc] Close",
+  "legacy_network_engine.ui.fbd2f": " OFF",
+  "legacy_network_engine.ui.81ff": " ON",
+  "legacy_network_engine.ui.30713e2c": "Join {}  {} ms",
+  "legacy_network_engine.ui.c843e58d": "Optimization",
+  "legacy_network_engine.ui.4f60b72b": "No latency sample",
+  "legacy_network_engine.ui.3da6e393": "Preferred region",
+  "legacy_network_engine.ui.aeda61b7": "Multiplayer: tag saved names [{}]",
+  "legacy_network_engine.ui.eba84e36": "No ready [{}] server. Wait in list, reopen.",
+  "legacy_network_engine.ui.d3780adc": "Server reported ping: {} ms"
+}

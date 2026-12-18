@@ -53,10 +53,10 @@ final class Panel extends Screen {
         label(d,"Legacy Network Engine",36,13,0xffffd458);
         label(d,"X",268,13,hit(mx,my,260,5,24,24)?WHITE:MUTED);
         box(d,13,31,262,1,0xff51475f);
-        label(d,"Optimization",13,42,WHITE);
+        label(d,net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.c843e58d"),13,42,WHITE);
         box(d,247,39,28,14,prefs.enabled?0xff9966de:0xff504c58);
         box(d,prefs.enabled?263:249,41,10,10,WHITE);
-        label(d,"Preferred region",13,63,MUTED);
+        label(d,net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.3da6e393"),13,63,MUTED);
         for(int i=0;i<4;i++) {
             int left=13+67*i;
             String region=Settings.REGIONS.get(i);
@@ -67,21 +67,21 @@ final class Panel extends Screen {
                 d.drawText(textRenderer,s,x+left+(61-textRenderer.getWidth(s))/2,y+85,0xff20172b,false);
             } else d.drawCenteredTextWithShadow(textRenderer,region,x+left+30,y+85,WHITE);
         }
-        String status="Multiplayer: tag saved names ["+prefs.region+"]";
+        String status=net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.aeda61b7").replace("{}",prefs.region);
         if(client.player!=null && client.getNetworkHandler()!=null) {
             var entry=client.getNetworkHandler().getPlayerListEntry(client.player.getUuid());
-            status=entry==null?"No latency sample":"Server reported ping: "+entry.getLatency()+" ms";
+            status=entry==null?net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.4f60b72b"):net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.d3780adc").replace("{}",String.valueOf(entry.getLatency()));
         }
-        if(parent instanceof MultiplayerScreen) status="No ready ["+prefs.region+"] server. Wait in list, reopen.";
-        if(!prefs.enabled) status="Regional recommendations off";
+        if(parent instanceof MultiplayerScreen) status=net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.eba84e36").replace("{}",prefs.region);
+        if(!prefs.enabled) status=net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.484f54c8");
         if(candidate!=null) {
             box(d,13,106,262,22,hit(mx,my,13,106,262,22)?0xff514760:0xff30293e);
             status="Join "+textRenderer.trimToWidth(candidate.name,156)+"  "+candidate.ping+" ms";
         }
         label(d,prefs.warning.isEmpty()?status:prefs.warning,16,113,candidate==null?MUTED:LILAC);
         box(d,13,133,262,1,0xff51475f);
-        label(d,"["+key.getBoundKeyLocalizedText().getString()+"] Toggle",13,143,WHITE);
-        label(d,"[Esc] Close",211,143,WHITE);
+        label(d,net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.a1377494").replace("{}",key.getBoundKeyLocalizedText().getString()),13,143,WHITE);
+        label(d,net.minecraft.client.resource.language.I18n.translate("legacy_network_engine.ui.fe0ac7fb"),211,143,WHITE);
     }
     @Override public boolean mouseClicked(Click c,boolean twice) {
         if(c.button()!=0) return false;

@@ -1,0 +1,16 @@
+{
+  "key.category.legacy_network.controls": "Legacy Network Engine",
+  "key.legacy_network.toggle": "Optimierung (Umschalt für Menü)",
+  "legacy_network_engine.ui.484f54c8": "Regionale Tipps aus",
+  "legacy_network_engine.ui.a1377494": "[{}] Umschalten",
+  "legacy_network_engine.ui.fe0ac7fb": "[Esc] Schließen",
+  "legacy_network_engine.ui.fbd2f": " AUS",
+  "legacy_network_engine.ui.81ff": " AN",
+  "legacy_network_engine.ui.30713e2c": "Beitreten {}  {} ms",
+  "legacy_network_engine.ui.c843e58d": "Optimierung",
+  "legacy_network_engine.ui.4f60b72b": "Keine Latenzmessung",
+  "legacy_network_engine.ui.3da6e393": "Bevorzugte Region",
+  "legacy_network_engine.ui.aeda61b7": "Mehrspieler: Namen markieren [{}]",
+  "legacy_network_engine.ui.eba84e36": "Kein Server [{}]. In der Liste warten, neu öffnen.",
+  "legacy_network_engine.ui.d3780adc": "Server-Ping: {} ms"
+}
